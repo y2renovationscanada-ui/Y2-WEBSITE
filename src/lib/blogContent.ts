@@ -2200,7 +2200,7 @@ export const blogPosts: BlogPost[] = [
   "description": "Wet bar or dry bar? Compare features, plumbing needs, costs, and the best locations to choose the right home bar for your Markham basement or main floor.",
   "date": "2026-12-01",
   "readingMinutes": 7,
-  "heroImage": '/images/blog-wet-dry-bar-jpg',
+  "heroImage": '/images/blog-wet-dry-bar.jpg',
   "heroAlt": "Custom wet bar with sink, quartz countertop, and LED-lit shelving in a finished basement",
   "sections": [
     {
