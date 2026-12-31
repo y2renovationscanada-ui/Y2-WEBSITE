@@ -4,8 +4,11 @@ import { getLocationPageData } from "@/lib/locationContent";
 import { targetCities } from "@/lib/locations";
 import { site } from "@/lib/content";
 
+/** Cities with their own page folder. Listing them here too makes each build pick one of the two pages at random. */
+const CITIES_WITH_OWN_PAGE = ["markham", "oakville"];
+
 export function generateStaticParams() {
-  return targetCities.map((c) => ({ city: c.slug }));
+  return targetCities.filter((c) => !CITIES_WITH_OWN_PAGE.includes(c.slug)).map((c) => ({ city: c.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ city: string }> }) {
