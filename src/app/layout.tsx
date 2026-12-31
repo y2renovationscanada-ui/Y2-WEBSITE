@@ -1,6 +1,6 @@
 import "./globals.css";
 import type { ReactNode } from "react";
-import { Roboto, Open_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import { site, images } from "@/lib/content";
 import { organizationSchema } from "@/lib/schema";
 import JsonLd from "@/components/JsonLd";
@@ -12,15 +12,22 @@ import Script from "next/script";
 const GA_MEASUREMENT_ID = "G-3Q43K0BYFK";
 const GTM_ID = "GTM-P6BQHBGZ";
 
-const roboto = Roboto({
-  subsets: ["latin"],
-  weight: ["400", "500", "700"],
+// Served from npm packages: fetching from Google Fonts during the build failed at random.
+const roboto = localFont({
+  src: [
+    { path: "../../node_modules/@fontsource-variable/roboto/files/roboto-latin-wght-normal.woff2", weight: "400" },
+    { path: "../../node_modules/@fontsource-variable/roboto/files/roboto-latin-wght-normal.woff2", weight: "500" },
+    { path: "../../node_modules/@fontsource-variable/roboto/files/roboto-latin-wght-normal.woff2", weight: "700" },
+  ],
   variable: "--font-roboto",
 });
 
-const openSans = Open_Sans({
-  subsets: ["latin"],
-  weight: ["400", "600", "700"],
+const openSans = localFont({
+  src: [
+    { path: "../../node_modules/@fontsource-variable/open-sans/files/open-sans-latin-wght-normal.woff2", weight: "400" },
+    { path: "../../node_modules/@fontsource-variable/open-sans/files/open-sans-latin-wght-normal.woff2", weight: "600" },
+    { path: "../../node_modules/@fontsource-variable/open-sans/files/open-sans-latin-wght-normal.woff2", weight: "700" },
+  ],
   variable: "--font-open-sans",
 });
 
