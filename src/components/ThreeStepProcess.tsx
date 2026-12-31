@@ -1,8 +1,12 @@
-import { site, threeSteps } from "@/lib/content";
+"use client";
+
+import { threeSteps } from "@/lib/content";
+import { useSitePhone } from "@/lib/useSitePhone";
 import { QuoteButton } from "./QuoteModal";
 
 /** Compact 3-step "how it works" section for service & location landing pages. */
 export default function ThreeStepProcess({ heading = "Get Started in 3 Simple Steps" }: { heading?: string }) {
+  const phone = useSitePhone();
   return (
     <section className="section-pad bg-surface">
       <div className="container-page">
@@ -23,8 +27,8 @@ export default function ThreeStepProcess({ heading = "Get Started in 3 Simple St
 
         <div className="mt-10 flex flex-col items-center justify-center gap-3">
           <QuoteButton className="btn-primary cursor-pointer">Get My Free Quote</QuoteButton>
-          <a href={`tel:${site.phone.replace(/\D/g, "")}`} className="text-sm font-bold text-brand-dark hover:text-brand">
-            or call {site.phone}
+          <a href={`tel:${phone.replace(/\D/g, "")}`} className="text-sm font-bold text-brand-dark hover:text-brand">
+            or call {phone}
           </a>
         </div>
       </div>

@@ -202,7 +202,7 @@ export default function BathroomClient({
 }: {
   items?: typeof faqs;
 }) {
-  const tel = `tel:${site.phone.replace(/\D/g, "")}`;
+  const tel = `tel:${site.phoneAds.replace(/\D/g, "")}`;
   const [open, setOpen] = useState<number | null>(0);
 
   return (
@@ -246,7 +246,7 @@ export default function BathroomClient({
                   Get Bathroom Renovation Quote
                 </QuoteButton>
                 <a href={tel} className="btn-outline-light text-center">
-                  Call {site.phone}
+                  Call {site.phoneAds}
                 </a>
               </div>
             </div>
@@ -336,7 +336,7 @@ See The Difference
           <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <QuoteButton className="btn-primary cursor-pointer">GET MY FREE BATHROOM QUOTE</QuoteButton>
             <a href={tel} className="text-center text-sm font-bold text-brand-dark hover:text-brand">
-              or call {site.phone}
+              or call {site.phoneAds}
             </a>
           </div>
         </div>
@@ -417,7 +417,7 @@ See The Difference
               </p>
               <p className="mt-1 text-sm text-muted">Mon–Fri: 8 a.m. – 6 p.m. — walk-ins welcome, or call ahead to book a time.</p>
               <a
-                href={`tel:${site.phone.replace(/\D/g, "")}`}
+                href={`tel:${site.phoneAds.replace(/\D/g, "")}`}
                 className="btn-primary mt-6 inline-flex"
               >
                 Call to Book a Showroom Visit

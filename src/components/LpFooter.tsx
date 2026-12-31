@@ -37,10 +37,10 @@ export default function Footer() {
                   English
                 </p>
                 <a
-                  href={`tel:${site.phone.replace(/\D/g, "")}`}
+                  href={`tel:${site.phoneAds.replace(/\D/g, "")}`}
                   className="font-semibold hover:text-accent"
                 >
-                  {site.phone}
+                  {site.phoneAds}
                 </a>
               </div>
               <div>

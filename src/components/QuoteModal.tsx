@@ -1,7 +1,7 @@
 "use client";
 
 import { createContext, useCallback, useContext, useRef, type ReactNode } from "react";
-import { site } from "@/lib/content";
+import { useSitePhone } from "@/lib/useSitePhone";
 import QuoteForm from "./QuoteForm";
 
 const QuoteModalContext = createContext<{ open: () => void }>({ open: () => {} });
@@ -20,6 +20,7 @@ export function QuoteButton({ className, children }: { className?: string; child
 }
 
 export default function QuoteModalProvider({ children }: { children: ReactNode }) {
+  const phone = useSitePhone();
   const dialogRef = useRef<HTMLDialogElement>(null);
 
   const open = useCallback(() => {
@@ -71,8 +72,8 @@ export default function QuoteModalProvider({ children }: { children: ReactNode }
 
           <p className="mt-5 border-t border-stone-200 pt-4 text-center text-sm text-muted">
             Prefer to talk now?{" "}
-            <a href={`tel:${site.phone.replace(/\D/g, "")}`} className="font-bold text-brand hover:underline">
-              Call {site.phone}
+            <a href={`tel:${phone.replace(/\D/g, "")}`} className="font-bold text-brand hover:underline">
+              Call {phone}
             </a>
           </p>
         </div>

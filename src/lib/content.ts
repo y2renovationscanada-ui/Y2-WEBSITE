@@ -3,6 +3,8 @@ export const site = {
   shortName: "Y2",
   tagline: "Your Trusted Experts for Kitchen, Bathroom and Home Renovations in the Greater Toronto Area",
   phone: "(647) 507-3639",
+  /** Shown only on the ad landing pages. */
+  phoneAds: "(647) 503-2374",
   phoneChinese: "(647) 294-2888",
   phoneHeader: "(647) 503-2374",
   email: "info@y2canada.com",
