@@ -1,15 +1,18 @@
-import { site } from "@/lib/content";
+"use client";
+
+import { useSitePhone } from "@/lib/useSitePhone";
 import { QuoteButton } from "./QuoteModal";
 
 /** Mobile-only sticky bottom bar: click-to-call + quote modal. */
 export default function StickyCallBar() {
+  const phone = useSitePhone();
   return (
     <>
       {/* spacer so page content is never hidden behind the fixed bar */}
       <div className="h-16 lg:hidden" aria-hidden="true" />
       <div className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-2 border-t border-stone-200 bg-white pb-[env(safe-area-inset-bottom)] shadow-[0_-4px_12px_rgba(0,0,0,0.08)] lg:hidden">
         <a
-          href={`tel:${site.phone.replace(/\D/g, "")}`}
+          href={`tel:${phone.replace(/\D/g, "")}`}
           className="flex items-center justify-center gap-2 py-4 text-sm font-bold text-brand-dark transition-colors duration-200 hover:bg-surface"
         >
           <svg className="h-5 w-5 text-brand" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>

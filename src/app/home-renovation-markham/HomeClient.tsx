@@ -168,7 +168,7 @@ export default function HomeClient({
 }: {
   items?: typeof faqs;
 }) {
-  const tel = `tel:${site.phone.replace(/\D/g, "")}`;
+  const tel = `tel:${site.phoneAds.replace(/\D/g, "")}`;
   const [open, setOpen] = useState<number | null>(0);
 
   return (
@@ -212,7 +212,7 @@ export default function HomeClient({
                 CLAIM MY 15% SAVING
               </QuoteButton>
               <a href={tel} className="btn-outline-light text-center">
-                Call {site.phone}
+                Call {site.phoneAds}
               </a>
             </div>
             <p className="mt-5 text-sm text-white/80">
@@ -270,7 +270,7 @@ export default function HomeClient({
                   SEE WHAT MY RENOVATION WOULD COST
                 </QuoteButton>
                 <a href={tel} className="text-sm font-bold text-brand-dark hover:text-brand">
-                  or call {site.phone}
+                  or call {site.phoneAds}
                 </a>
               </div>
             </div>
@@ -308,7 +308,7 @@ export default function HomeClient({
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <QuoteButton className="btn-primary cursor-pointer">BOOK MY FREE CONSULTATION</QuoteButton>
             <a href={tel} className="text-sm font-bold text-brand-dark hover:text-brand">
-              or call {site.phone}
+              or call {site.phoneAds}
             </a>
           </div>
         </div>
@@ -336,7 +336,7 @@ export default function HomeClient({
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
                 <QuoteButton className="btn-primary cursor-pointer">Book My Free Consultation</QuoteButton>
                 <a href={tel} className="text-sm font-bold text-brand-dark hover:text-brand">
-                  or call {site.phone}
+                  or call {site.phoneAds}
                 </a>
               </div>
             </div>
@@ -422,7 +422,7 @@ export default function HomeClient({
           <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <QuoteButton className="btn-primary cursor-pointer">CLAIM MY 15% SAVING</QuoteButton>
             <a href={tel} className="text-sm font-bold text-brand-dark hover:text-brand">
-                  or call {site.phone}
+                  or call {site.phoneAds}
                 </a>
           </div>
         </div>
@@ -477,7 +477,7 @@ export default function HomeClient({
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
                 <QuoteButton className="btn-primary cursor-pointer">Book My Free Consultation</QuoteButton>
                 <a href={tel} className="text-sm font-bold text-brand-dark hover:text-brand">
-                  or call {site.phone}
+                  or call {site.phoneAds}
                 </a>
               </div>
             </div>

@@ -15,7 +15,7 @@ export default function KitchenClient({
 }: {
   items?: typeof faqs;
 }) {
-  const tel = `tel:${site.phone.replace(/\D/g, "")}`;
+  const tel = `tel:${site.phoneAds.replace(/\D/g, "")}`;
   const [open, setOpen] = useState<number | null>(0);
 
   return (
@@ -61,7 +61,7 @@ export default function KitchenClient({
                   BOOK YOUR FREE CONSULTATION
                 </QuoteButton>
                 <a href={tel} className="btn-outline-light text-center">
-                  Call {site.phone}
+                  Call {site.phoneAds}
                 </a>
               </div>
               <p className="mt-5 text-sm text-white/80">
@@ -156,7 +156,7 @@ export default function KitchenClient({
                   href={tel}
                   className="text-sm font-bold text-brand-dark hover:text-brand"
                 >
-                  or call {site.phone}
+                  or call {site.phoneAds}
                 </a>
               </div>
             </div>
@@ -233,7 +233,7 @@ export default function KitchenClient({
                   href={tel}
                   className="text-sm font-bold text-brand-dark hover:text-brand"
                 >
-                  or call {site.phone}
+                  or call {site.phoneAds}
                 </a>
               </div>
             </div>
@@ -542,7 +542,7 @@ A lot of Markham kitchens were laid out for a different era of cooking, closed o
                   href={tel}
                   className="text-sm font-bold text-brand-dark hover:text-brand"
                 >
-                  or call {site.phone}
+                  or call {site.phoneAds}
                 </a>
               </div>
             </div>

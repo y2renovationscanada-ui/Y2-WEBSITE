@@ -36,7 +36,7 @@ export default function HomeClient({
 }: {
   items?: typeof faqs;
 }) {
-  const tel = `tel:${site.phone.replace(/\D/g, "")}`;
+  const tel = `tel:${site.phoneAds.replace(/\D/g, "")}`;
   const [open, setOpen] = useState<number | null>(0);
 
   return (
@@ -79,7 +79,7 @@ From the first conversation to the last walkthrough, the aim is simple: make the
                   BOOK YOUR FREE CONSULTATION
                 </QuoteButton>
                 <a href={tel} className="btn-outline-light text-center">
-                  Call {site.phone}
+                  Call {site.phoneAds}
                 </a>
               </div>
               <p className="mt-5 text-sm text-white/80">
@@ -168,7 +168,7 @@ Because the goal is a house that feels considered, not a house that feels renova
                   href={tel}
                   className="text-sm font-bold text-brand-dark hover:text-brand"
                 >
-                  or call {site.phone}
+                  or call {site.phoneAds}
                 </a>
               </div>
             </div>
@@ -232,7 +232,7 @@ Craftsmanship and attention to detail are the two things clients raise most ofte
                   href={tel}
                   className="text-sm font-bold text-brand-dark hover:text-brand"
                 >
-                  or call {site.phone}
+                  or call {site.phoneAds}
                 </a>
               </div>
             </div>
@@ -397,7 +397,7 @@ A house done as one project feels different from a house done in pieces. That is
                   href={tel}
                   className="text-sm font-bold text-brand-dark hover:text-brand"
                 >
-                  or call {site.phone}
+                  or call {site.phoneAds}
                 </a>
               </div>
             </div>

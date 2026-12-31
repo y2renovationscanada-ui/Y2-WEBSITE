@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from "react";
 import { quoteForm, site } from "@/lib/content";
 import { attributionFields } from "@/lib/attribution";
+import { useSitePhone } from "@/lib/useSitePhone";
 import { useRouter } from "next/navigation";
 
 const inputClass =
@@ -51,6 +52,7 @@ export default function QuoteForm({
   redirectTo?: string;
 }) {
   const router = useRouter(); 
+  const phone = useSitePhone();
   const [status, setStatus] = useState<Status>("idle");
   const [submitted, setSubmitted] = useState<SubmittedPayload | null>(null);
   const endpoint = webhookUrl || quoteForm.webhookUrl;
@@ -138,8 +140,8 @@ export default function QuoteForm({
         </a>
         <p className="mt-3 text-xs text-green-800/80">
           Or call{" "}
-          <a href={`tel:${site.phone.replace(/\D/g, "")}`} className="font-semibold underline">
-            {site.phone}
+          <a href={`tel:${phone.replace(/\D/g, "")}`} className="font-semibold underline">
+            {phone}
           </a>{" "}
           if you&apos;d rather talk first.
         </p>
@@ -205,7 +207,7 @@ export default function QuoteForm({
           {quoteForm.errorBody}{" "}
           <a href={`mailto:${site.email}`} className="font-semibold underline">{site.email}</a>
           {" · "}
-          <a href={`tel:${site.phone.replace(/\D/g, "")}`} className="font-semibold underline">{site.phone}</a>
+          <a href={`tel:${phone.replace(/\D/g, "")}`} className="font-semibold underline">{phone}</a>
         </p>
       )}
 
@@ -224,8 +226,8 @@ export default function QuoteForm({
         <h2 className="text-center text-3xl font-bold">Get Your Free Renovation Quote</h2>
         <p className="mt-2 text-center text-white/70">
           Tell us about your project — or call{" "}
-          <a href={`tel:${site.phone.replace(/\D/g, "")}`} className="font-bold text-white hover:text-accent">
-            {site.phone}
+          <a href={`tel:${phone.replace(/\D/g, "")}`} className="font-bold text-white hover:text-accent">
+            {phone}
           </a>{" "}
           to talk now.
         </p>
